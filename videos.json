@@ -1,1 +1,27 @@
-{"channel":"","videos":[]}
+{
+ "channel": "mydemoexam",
+ "videos": [
+  {
+   "id": 3,
+   "title": "Video 3",
+   "tags": [
+    "SSC",
+    "Maths"
+   ],
+   "duration": "",
+   "thumb": "https://cdn5.telesco.pe/file/cUnk0klMlQhF582NtTWrP8IpkvqhLsUh1SxWwSf06ZD2h7QE2lfripsDaS6HnRgLw0tOwLnfp1JV2hb5PMbya6tEm0Mikrxhq66wCH8OG9Uos8E8J3y5DDM3AnzLkEUnZKxYd9jY4u9cyMNXwiJYHgWamu_jU3bDezASFRSYIFDqdKQvRzI9ZfU99z3xQR_L6ICnz5c6YfIkJ7bDE1qf3B-8mM0cND34gC1J8HQ8lNDwGz5iUWZjViZgZzfytoX4mKdpPLDzYfbGnggPke-9BhRYevqt4UfRWvmS-cJLLlDoBUkOXuMj5G67qvQwg-fBFO6wR9dinZMGMp-1e6DesA",
+   "date": "2026-12-08T04:30:23+00:00"
+  },
+  {
+   "id": 2,
+   "title": "Test clip.",
+   "tags": [
+    "SSC",
+    "Maths"
+   ],
+   "duration": "",
+   "thumb": "https://cdn5.telesco.pe/file/KP1cnNYLCBYqeT4-z89AxKN0BBigmpMHs0BIqwVFwTWEHfiD7FTA1R5xUn62Yn1_73UhkjsncQMMEslbbT2KxGwfxBgMsBWSfWT2sT1DuhgHb88y3Xnhq437FQfEz8DKsTlE1JnBnMvuQvAP2kzJihU9k3W4ia2W0F_PWmPFi74Opv6N_0Crkjhk_zJbpxWZ9GaxE4Jr_FkQbNw7FkqXHgHyUNIyixYobv593od6ZQLViOqw0qvWyHCO9U8f8yRUqlh7USMKUYPUDvRssy841Q5_Z6zkP089PysWx-MjgXaJDf0CiGKWvxalbzQcKIgVsRzBJXr-WApar4bgxSGJrw",
+   "date": "2026-12-08T04:11:36+00:00"
+  }
+ ]
+}
