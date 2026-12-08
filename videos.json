@@ -2,6 +2,17 @@
  "channel": "mydemoexam",
  "videos": [
   {
+   "id": 7,
+   "title": "Video 7",
+   "tags": [
+    "UPSC",
+    "Polity"
+   ],
+   "duration": "",
+   "thumb": "https://cdn5.telesco.pe/file/Q7P-PTk2ILWJre0mFNPZ9cu20oM5mHRikYOyS0uaAHZE4i30yEaE6qC1_YN9UoID9TG8kc1OgZGn052hJwSeSi3qr3PtHF8_EAfevgq_FW6YpXTBDKHPoxe9Cpc4XlYSMN_cv4BFI9U47aSRE1ZbMbs50_CqpOTM-Cfp9pFpyRn7UoYdoNkkQKl1-t3DAfzKczdW-OKCKXbOQz2iX8tjJDyeOS65MaYnlHiFOG9Y2mbA1BSI8hCBOsf1K973bAsNTrxY-o0qeN0r7k1Fndg1hUwXzzNRpNiia-D3fUmjcMAWu56ffZFYdJzO51woGoH31eYshJPk1d0axALmDwGzuQ",
+   "date": "2026-12-08T05:17:54+00:00"
+  },
+  {
    "id": 6,
    "title": "Video 6",
    "tags": [
