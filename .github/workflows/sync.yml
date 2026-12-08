@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-   CHANNEL: mydemo0
+   CHANNEL: mydemoexam
 
 jobs:
   sync:
